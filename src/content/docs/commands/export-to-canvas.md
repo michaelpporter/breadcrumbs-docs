@@ -17,7 +17,7 @@ Limit the field groups (e.g. just `down`) to export a clean subtree instead of t
 Change the defaults under `Settings > Commands > Create canvas`
 
 - **Field groups**: Which [field groups](/field-groups/) the traversal follows. Empty follows every field — which from a hub note can pull in the whole connected graph, so pick a direction like `down` for a focused map. The fields are read from the selected groups each time you export, so a field you add to a group later is included automatically.
-- **Depth**: How many edges to follow out from the active note.
+- **Depth**: How many edges to follow out from the active note. Large exports also stop opening new branches after about 100 notes. See [Traversal limits](/concepts/#traversal-limits).
 - **Direction**: `Left → right` (depth runs in columns) or `Top → bottom` (depth runs in rows).
 - **Semantic edge anchors**: Attach each edge by the meaning of its field instead of by the layout direction. Off by default. See [Semantic edge anchors](#semantic-edge-anchors).
 - **Target Path Template**: Template for the name (path) of the canvas file. You don't need to add the `.canvas` extension. Placeholders:

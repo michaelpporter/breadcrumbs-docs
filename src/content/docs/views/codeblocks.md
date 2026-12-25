@@ -138,7 +138,7 @@ _Example_:
 - `depth: [1, 3]` - show all paths between 1 and 3 levels deep
 - `depth: [3]` - show all paths _atleast_ 3 levels deep
 
-By default, all depths are shown.
+If you don't set a maximum, `tree` and `markmap` codeblocks stop at 5 levels, and `mermaid` codeblocks stop at 10. `tree` and `markmap` also stop opening new branches after about 100 items. See [Traversal limits](/concepts/#traversal-limits).
 
 ### `collapse`
 

@@ -15,7 +15,7 @@ Change under `Settings > Views > Tree`
 - **Collapse**: Fold the nested paths by default
 - **Find Root**: Walk up the hierarchy to find the root note, then display the tree from there. Also togglable via the toolbar button. When off, the tree starts from the current file
 - **Find Root Field Groups**: The [field groups](/field-groups/) used to walk up to the root when **Find Root** is enabled. Defaults to `ups`
-- **Default Depth**: How many levels deep the tree expands by default
+- **Default Depth**: How many levels deep the tree expands by default. Large trees also stop opening new branches after about 100 items. See [Traversal limits](/concepts/#traversal-limits)
 - **Edge Sort**: Change the [edge sorter](/concepts/#edge-sorters) used
 - **Show Attributes**: Choose which [edge attributes](/concepts/#edge-attributes) show
 - **Field Groups**: Choose which [field groups](/field-groups/) are shown

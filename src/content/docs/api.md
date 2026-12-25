@@ -113,7 +113,7 @@ window.BCAPI.create_list_index(
 interface ListIndexOptions {
     indent: string;              // e.g. "\\t" (converted to real tab)
     fields: string[];            // field labels to traverse; empty = all fields
-    max_count?: number;          // max total nodes visited (default 1000)
+    max_count?: number;          // max total items (default and maximum 10000)
     max_depth?: number;          // max traversal depth (default 100)
     link_kind: "wiki" | "markdown" | "none";
     edge_sort_id: {
@@ -129,6 +129,8 @@ interface ListIndexOptions {
     };
 }
 ```
+
+If the list reaches `max_count`, it is cut short without an error. See [Traversal limits](/concepts/#traversal-limits).
 
 **Example:**
 

@@ -67,6 +67,27 @@ So in short, a graph traversal is a way to explore all parts of a connected stru
 
 Applied to Breadcrumbs, many of the [Views](/views/) run a traversal - starting from the currently active note - and find all paths going outwards. Often, the resulting paths are filtered, such that they meet some criteria (usually that every edge in the path has a given [field](/edge-fields/) attribute).
 
+## Traversal limits
+
+Breadcrumbs limits how much of the graph it follows, so a large or tangled vault doesn't freeze Obsidian. An _item_ is one line in the result. A note with several parents counts once under each of them.
+
+| Feature | Depth | Items |
+|---|---|---|
+| [Create List Index](/commands/create-list-index/) | 100 levels | 10,000 |
+| [Tree View](/views/tree-view/) | Set by **Default Depth** and the toolbar | About 100 |
+| [Trail View](/views/trail-view/) | 5 levels | About 100 |
+| [Codeblocks](/views/codeblocks/): `tree`, `markmap` | 5 levels unless you set `depth` | About 100 |
+| [Codeblocks](/views/codeblocks/): `mermaid` | 10 levels unless you set `depth` | No item limit |
+| [Export to Canvas](/commands/export-to-canvas/) | Set by **Depth** | About 100 |
+
+"About 100" means that once 100 items are found, Breadcrumbs stops opening new branches. It still lists every note in the branches it has already opened, so you can see more than 100. No branch is followed past 10,000 items in total. The notes directly linked from the starting note are always all listed.
+
+If something is missing from a large result, start from a note lower down, or follow fewer [field groups](/field-groups/).
+
+:::note
+In 4.23.0 and earlier, Create List Index stopped at about 1,000 items without telling you.
+:::
+
 ## Edge Field Groups
 
 An _edge field group_ is a named collection of [edge fields](/edge-fields/) used to filter which edges are considered by a view or command. Rather than specifying individual fields each time, you define a group once and reference it by name.

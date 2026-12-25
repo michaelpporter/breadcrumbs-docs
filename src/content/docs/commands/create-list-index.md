@@ -26,3 +26,9 @@ The output format matches the required format for the [List Notes](/explicit-edg
 - **Show Attributes**: Which [edge attributes](/concepts/#edge-attributes) to show
 - **Indent**: Choose the string to use for indentation in the list (e.g. "` `", "`\t`")
 - **Link Kind**: Choose the kind of links to use in the list. Options include "wiki", "markdown", and "none"
+
+## Limits
+
+The list holds up to 10,000 items and goes up to 100 levels deep. If it reaches 10,000 items, Breadcrumbs still copies the list, and a notice tells you it may be incomplete. To get the rest, build separate lists from notes lower down.
+
+In 4.23.0 and earlier, the limit was about 1,000 items and there was no notice. See [Traversal limits](/concepts/#traversal-limits) for the limits of other features.

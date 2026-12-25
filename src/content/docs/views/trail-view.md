@@ -23,7 +23,7 @@ Change under `Settings > Views > Page > Trail`
 - **Enable**: Show/hide the Trail View at the top of your notes.
 - **Format**: Show the results in a `path` or `grid` format (the underlying data is still the same). <!-- TODO: Show example image -->
 - **Path Selection**: Show `all` paths, or only the `shortest`/`longest` path.
-- **Default Depth**: A maximum _depth_ of the paths. If the paths go longer than the max depth, they are sliced off. Defaults to `999` (effectively unlimited).
+- **Default Depth**: A maximum _depth_ of the paths. If the paths go longer than the max depth, they are sliced off. Defaults to `999`, but the Trail View never goes further than 5 levels up. See [Traversal limits](/concepts/#traversal-limits).
 - **Field Groups**: Choose which [field groups](/field-groups/) are shown. By default, the `ups` group is shown.
 - **Merge Fields**: [Traverse](/concepts/#traversal) each [field](/edge-fields/) separately, or all together.
 - **Show Controls**: Show/hide a set of controls on top of the Trail View to change the format, depth, and path selection interactively.
