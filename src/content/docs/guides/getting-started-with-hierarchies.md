@@ -10,7 +10,10 @@ flowchart BT
 ```
 
 :::caution[REQUIREMENTS]
-Breadcrumbs 4.15.0+ requires **Obsidian 1.13.0 or later**. On Obsidian 1.12, stay on Breadcrumbs 4.14.2 (maintained on the [`1.12-compat`](https://github.com/michaelpporter/breadcrumbs/tree/1.12-compat) branch).
+Breadcrumbs 4.22.0+ requires **Obsidian 1.14.0 or later**. Upgrading Obsidian is free and recommended. On an older version, use the last Breadcrumbs release that supports it. These releases keep working but no longer get fixes:
+
+- **Obsidian 1.13:** Breadcrumbs 4.21.14
+- **Obsidian 1.12 (1.12.3 or later):** Breadcrumbs 4.14.7, from the frozen [`1.12-compat`](https://github.com/michaelpporter/breadcrumbs/tree/1.12-compat) branch
 :::
 
 ## Steps
